@@ -1,0 +1,30 @@
+:root{
+    --cor-fundo:#0A0E17;    /*preto azulado*/
+    --cor-card-caixas:#1E293B;  /*cinza chumbo*/
+    --cor-tx-secundarios:#94A3B8;   /*cinza claro*/
+    --cor-tx-principal:#E2E8F0; /*branco gelo*/
+    --cor-button-link:#3B82F6;  /*azul eletrico*/
+    --cor-brilho-particulas:#38BDF8;   /*azul ciano*/
+}
+
+body{
+   background-color: var(--cor-fundo);
+   font-family: "Montserrat", sans-serif;
+   color: var(--cor-tx-principal);
+}
+
+a{
+    color: var(--cor-button-link);
+    text-decoration: none;
+}
+
+#habilidades span{
+    color: var(--cor-tx-secundarios);
+    font-size: 12px;
+}
+
+#sobre img{
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+}
