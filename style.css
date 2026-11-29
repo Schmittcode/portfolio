@@ -1,3 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root{
     --cor-fundo:#0A0E17;    /*preto azulado*/
     --cor-card-caixas:#1E293B;  /*cinza chumbo*/
@@ -11,6 +17,8 @@ body{
    background-color: var(--cor-fundo);
    font-family: "Montserrat", sans-serif;
    color: var(--cor-tx-principal);
+
+   padding: 0 30px;
 }
 
 a{
@@ -27,4 +35,18 @@ a{
     border-radius: 50%;
     width: 250px;
     height: 250px;
+}
+
+section{
+    padding: 60px 0;
+}
+
+p{
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+h2{
+    font-size: 32px;
+    margin-bottom: 24px;
 }
