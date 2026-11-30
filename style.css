@@ -92,3 +92,26 @@ h2{
 .btn:active{
     transform: scale(0.98);
 }
+
+header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 0;
+}
+
+nav{
+    display: flex;
+    gap: 32px;
+}
+
+.grupo-botoes{
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
