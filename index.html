@@ -23,6 +23,7 @@
     </header>
 
     <main class="container">
+
         <section id="inicio">
           <p>Olá, eu sou</p>
           <h1>Dexter Schmitt</h1>
@@ -31,11 +32,13 @@
             Estudante de Sistemas de Informação, criando soluções que resolvem
             problemas reais.
           </p>
+
           <div class="grupo-botoes">
             <a class="btn btn-principal" href="#projetos">Ver projetos</a>
             <a class="btn btn-secundario" href="#contato">Fale comigo</a>
           </div>
         </section>
+
         <section id="sobre">
           <h2>Sobre mim</h2>
           <img src="assets/imagem_perfil.jpg" alt="Foto do Perfil de Dexter Schmitt">
@@ -53,41 +56,52 @@
             HTML, CSS e JavaScript foi escrita por mim enquanto aprendo.
           </p>
         </section>
+
         <section id="habilidades">
           <h2>Habilidades</h2>
           <p>Tecnologias que já uso e que estou estudando:</p>
           <ul>
-            <li>HTML <span>Estudando</span></li>
-            <li>CSS <span>Estudando</span></li>
-            <li>JavaScript <span>Estudando</span></li>
-            <li>Banco de Dados <span>Estudando</span></li>
-            <li>Git e GitHub <span>Estudando</span></li>
-            <li>VS Code <span>Já uso</span></li>
+            <li class="vidro">HTML <span>Estudando</span></li>
+            <li class="vidro">CSS <span>Estudando</span></li>
+            <li class="vidro">JavaScript <span>Estudando</span></li>
+            <li class="vidro">Banco de Dados <span>Estudando</span></li>
+            <li class="vidro">Git e GitHub <span>Estudando</span></li>
+            <li class="vidro">VS Code <span>Já uso</span></li>
           </ul>
         </section>
+
         <section id="projetos">
           <h2>Projetos</h2>
           <p>Projetos que estou construindo do zero enquanto estou aprendendo.</p>
-          <article>
-            <h3>Portfólio Pessoal</h3>
-            <p>Este site! Portfólio responsivo com fundo de partículas interativo, feito do zero com HTML, CSS e JavaScript puro, sem frameworks.</p>
-            <ul>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>Canvas</li>
-            </ul>
-            <a href="#">Ver online</a>
-            <a href="https://github.com/Schmittcode/portfolio" target="_blank" rel="noopener">Link GitHub</a>
-          </article>
-          <article>
-            <h3>Em breve</h3>
-            <p>Próximo projeto em desenvolvimento. <br>
-              Acompanhe pelo GitHub
-            </p>
-            <a href="https://github.com/Schmittcode" target="_blank" rel="noopener">GitHub: Schmittcode</a>
-          </article>
+
+          <div class="grade-projetos">
+            <article class="vidro">
+              <h3>Portfólio Pessoal</h3>
+              <p>Este site! Portfólio responsivo com fundo de partículas interativo, feito do zero com HTML, CSS e JavaScript puro, sem frameworks.</p>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Canvas</li>
+              </ul>
+
+              <div class="grupo-botoes">
+                <a class="btn btn-principal btn-pequeno" href="#">Ver online</a>
+                <a class="btn btn-secundario btn-pequeno" href="https://github.com/Schmittcode/portfolio" target="_blank" rel="noopener">Ver código</a>
+              </div>
+            </article>
+            <article class="vidro">
+              <h3>Em breve</h3>
+              <p>Próximo projeto em desenvolvimento. <br>
+                Acompanhe pelo GitHub.
+              </p>
+
+              <div class="grupo-botoes">
+                <a class="btn btn-secundario btn-pequeno" href="https://github.com/Schmittcode" target="_blank" rel="noopener">GitHub: Schmittcode</a></div>
+            </article>
+          </div>
         </section>
+
         <section id="contato">
           <h2>Contato</h2>
           <p>Quer conversar sobre um projeto, uma oportunidade ou só trocar uma ideia? <br>
