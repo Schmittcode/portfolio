@@ -13,6 +13,10 @@
   --cor-destaque: #38bdf8; /*azul ciano*/
 }
 
+html{
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--cor-fundo);
   font-family: "Montserrat", sans-serif;
@@ -26,6 +30,12 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 0;
+}
+
+header span{
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--cor-tx-principal);
 }
 
 nav {
@@ -123,6 +133,7 @@ h2 {
   display: flex;
   gap: 16px;
   margin-top: 32px;
+  flex-wrap: wrap;
 }
 
 .btn {
@@ -235,4 +246,13 @@ footer{
   text-align: center;
   font-size: 14px;
   color: var(--cor-tx-secundarios);
+}
+
+
+@media(max-width:780px){
+
+  .sobre-mim{
+    flex-direction: column;
+  }
+
 }
