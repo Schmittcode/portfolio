@@ -33,6 +33,30 @@ nav {
   gap: 32px;
 }
 
+#inicio{
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  min-height: 90vh;
+}
+
+h1{
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+
+.subtitulo{
+  font-size: 24px;
+  color: var(--cor-destaque);
+}
+
+.sobre-mim{
+  display: flex;
+  gap: 48px;
+  align-items: center;
+}
+
 a {
   color: var(--cor-button-link);
   text-decoration: none;
@@ -202,4 +226,13 @@ h2 {
 
 .grade-projetos article .grupo-botoes {
   margin-top: auto;
+}
+
+footer{
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 24px 0;
+
+  text-align: center;
+  font-size: 14px;
+  color: var(--cor-tx-secundarios);
 }
