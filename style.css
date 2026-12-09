@@ -11,6 +11,7 @@
   --cor-tx-principal: #e2e8f0; /*branco gelo*/
   --cor-button-link: #3b82f6; /*azul eletrico*/
   --cor-destaque: #38bdf8; /*azul ciano*/
+  --cor-borda: #ffffff1a;
 }
 
 html{
@@ -36,6 +37,17 @@ header span{
   font-size: 24px;
   font-weight: bold;
   color: var(--cor-tx-principal);
+}
+
+.btn-menu{
+  display:none;
+  cursor:pointer;
+
+  background-color: transparent;
+  color: var(--cor-tx-principal);
+  border: none;
+
+  font-size: 28px;
 }
 
 nav {
@@ -100,7 +112,7 @@ a {
   background-color: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(12px);
 
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--cor-borda);
 
   transition: all 0.4s ease;
 }
@@ -240,7 +252,7 @@ h2 {
 }
 
 footer{
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--cor-borda);
   padding: 24px 0;
 
   text-align: center;
@@ -253,6 +265,31 @@ footer{
 
   .sobre-mim{
     flex-direction: column;
+  }
+
+  .btn-menu{
+    display: block;
+  }
+
+  header{
+    flex-wrap: wrap;
+  }
+
+  nav{
+   display: none; 
+  }
+
+  nav.aberto{
+    display: flex;
+    flex-direction: column;
+
+    padding-top: 20px;
+
+    gap: 16px;
+    width: 100%;
+
+    margin-top: 16px;
+    border-top: 1px solid var(--cor-borda);
   }
 
 }
