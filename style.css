@@ -11,7 +11,7 @@
   --cor-tx-principal: #e2e8f0; /*branco gelo*/
   --cor-button-link: #3b82f6; /*azul eletrico*/
   --cor-destaque: #38bdf8; /*azul ciano*/
-  --cor-borda: #ffffff1a;
+  --cor-borda: #ffffff1a; /* borda sutil, branco 10% */
 }
 
 html{
